@@ -15,7 +15,7 @@
     </h1>
 
     <p>
-        Website promosi perusahaan kamiii.
+        Website promosi perusahaan kami.
     </p>
 
 </section>
