@@ -10,3 +10,5 @@ storage/logs/*
 storage/framework/views/*.php
 bootstrap/cache/*.php
 .phpunit.result.cache
+monitoring
+.env.grafana
